@@ -1,0 +1,51 @@
+.login-box {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 30px;
+  border: 1px solid #0cf141;
+  border-radius: 10px;
+  background-color: #0ac7f6;
+}
+
+.login-box h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.login-box input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  border: 1px solid #5312ea;
+}
+
+.login-box button {
+  width: 100%;
+  padding: 10px;
+  background-color: #5eea07;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.login-box button:hover {
+  background-color: #07bfd4;
+}
+
+.login-box a {
+  color: #1e07ea;
+  text-decoration: none;
+}
+
+.login-box a:hover {
+  text-decoration: underline;
+}
+.login-box label {
+  display: block;
+  text-align: right;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #333;
+}

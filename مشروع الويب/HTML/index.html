@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مستشفى صحتنا التنمويه - الرئيسية</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/style/2.3.4/style.css" rel="stylesheet">
+   <link rel="stylesheet" href="../css/login.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container d-flex justify-content-between align-items-center py-3">
+      <h1 class="m-0"><i class="fas fa-hospital"></i> مستشفى صحتنا التنمويه</h1>
+      <nav>
+        <ul class="nav">
+          <li class="nav-item"><a class="nav-link" href="index.html">الرئيسية</a></li>
+          <li class="nav-item"><a class="nav-link" href="adout.html">نبذة</a></li>
+          <li class="nav-item"><a class="nav-link" href="departments.html">الأقسام</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">اتصل بنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="login.html">تسجيل الدخول</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container mt-4">
+    <!-- Carousel -->
+    <div id="mainCarousel" class="carousel slide" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="../images/1.jpg" class="d-block w-10" alt="slide1">
+        </div>
+        <div class="carousel-item">
+          <img src="../images/2m.png" class="d-block w-10" alt="slide2">
+        </div>
+        <div class="carousel-item">
+          <img src="../images/3b.png" class="d-block w-10" alt="slide3">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#mainCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">السابق</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#mainCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">التالي</span>
+      </button>
+    </div>
+
+    <!-- Welcome Section -->
+    <section class="mt-4 row align-items-center">
+      <div class="col-md-6">
+        <h2>مرحبًا بكم في مستشفى صحتنا التنمويه</h2>
+        <p>نقدم أفضل خدمات الرعاية الصحية بأحدث التقنيات.</p>
+      </div>
+      <div class="col-md-6 video-wrap">
+        <video controls style="width:100%; max-height:360px;">
+          <source src="../videos/2m.mp4" type="video/mp4">
+        </video>
+      </div>
+    </section>
+
+    <!-- Buttons for Modal -->
+    <section class="mt-4">
+      <button id="openModal" class="btn btn-info me-2">عرض التفاصيل</button>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal fade" id="ajaxModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog">
+        <div class="modal-content p-3">
+          <span class="close btn btn-danger mb-2" data-bs-dismiss="modal">&times;</span>
+          <div id="modalContent">جاري التحميل...</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="text-center py-3 mt-4 bg-dark text-light">
+    © 2025 مستشفى صحتنا التنمويه - جميع الحقوق محفوظة
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
